@@ -249,6 +249,11 @@ but not robotics-specific
 - [Miru](https://www.miruml.com) - Deployment Infrastructure for Robotics and IoT
 
 
+## Resource Directories
+
+- [Botstest](https://botstest.com/) - Robot model profiles, source-linked specifications, development resources, and learning roadmaps.
+
+
 ## Related Awesome Lists
 
 - [Awesome HRI Datasets and Human Simulators](https://github.com/mjyc/awesome-hri-datasets)
