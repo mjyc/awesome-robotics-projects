@@ -158,6 +158,7 @@ that are physically accurate, photo realistic, or roboticist friendly.
 - [hackaday](https://hackaday.com/) and [hackaday.io](https://hackaday.io/) - "Hackaday.io is the world's largest collaborative hardware development community."
 - [hackster.io](https://www.hackster.io/) - "Hackster is a community dedicated to learning hardware, from beginner to pro."
 - [instructables](https://www.instructables.com/) - "Instructables is a community for people who like to make things."
+- [RoboGeeks](https://robogeeks.org/) - Catalogue of robots and kits with prices, plus a forum for buying and build questions.
 
 
 ## Conferences & Events
