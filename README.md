@@ -221,6 +221,7 @@ that are physically accurate, photo realistic, or roboticist friendly.
 - [Open Navigation LLC](https://www.opennav.org/) - Your Friendly Neighborhood Navigators
 - [PHANTOM AI](https://phantom.ai/) - Democratizing advanced driver assistance systems
 - [Physical Intelligence (π)](https://www.physicalintelligence.company/)
+- [PhysicalFleet](https://physicalfleet.io/) - Platform for intelligent robots from development to production: teleoperation, monitoring, OTA updates and remote debugging. Free for up to 3 devices
 - [Rapyuta Robotics](https://www.rapyuta-robotics.com/) - We make robots attainable and useful
 - [rethink robotics](https://www.rethinkrobotics.com/) - Rethink Robotics Meets German Engineering
 - [Roboto](https://www.roboto.ai/) - Curating the world's robotics data
