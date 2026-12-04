@@ -82,6 +82,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 ### ML & Vision
 
 - [any4lerobot](https://github.com/Tavish9/any4lerobot) - A collection of utilities and tools for LeRobot
+- [Kalanos](https://github.com/KalanosAI/kalanos) - Open-source CLI for auditing LeRobot datasets locally before training, with episode-level findings and a report showing which checks ran
 - [borglab/gtsam](https://github.com/borglab/gtsam) - Georgia Tech Smoothing and Mapping Library
 - [facebookresearch/theseus](https://github.com/facebookresearch/theseus) - A library for differentiable nonlinear optimization
 - [KFCore](https://github.com/jnz/KFCore) - A lightweight, high-performance Kalman Filter library in C, C++, and MATLAB
