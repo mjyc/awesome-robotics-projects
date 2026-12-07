@@ -98,6 +98,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 - [ROSBoard](https://github.com/MerdanBay/rosboard) - ROS node that runs a web server on your robot.
 - [Pixi: Modern package management for Robotics](https://prefix.dev/blog/reproducible-package-management-for-robotics)
 - [TermViz - ROS visualization on the terminal](https://github.com/carzum/termviz)
+- [unitree-sdk2-dds-doctor](https://github.com/zbrteamo/unitree-sdk2-dds-doctor) - Read-only CLI doctor for Unitree SDK2 / CycloneDDS (`sport_lease`, `500ms` lease XML generator, and ROS 2 Jazzy CMake/RMW checks)
 
 
 ## Data Visualization & UI
