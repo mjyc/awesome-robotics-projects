@@ -236,6 +236,7 @@ that are physically accurate, photo realistic, or roboticist friendly.
 - [Vinci](https://www.vinci4d.ai/) - Powering the future of hardware design
 - [Windows 10 IoT + ROS](https://microsoft.github.io/Win-RoS-Landing-Page/#) - Bringing the intelligent edge to robots with ROS on Windows 10 and Azure
 - [YOU ONLY NEED ONE HUB](https://yonohub.com/) - Cloud-based system for designing, sharing, and evaluating Autonomous Vehicles, ADAS, and Robotics.
+- [Joylink Robot](https://joylinkrobot.com/) - Industrial robotics, collaborative robot arms, and automation integration resources
 
 ### Deployment & DevEnv
 
