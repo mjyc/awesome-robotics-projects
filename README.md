@@ -98,6 +98,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 - [ROSBoard](https://github.com/MerdanBay/rosboard) - ROS node that runs a web server on your robot.
 - [Pixi: Modern package management for Robotics](https://prefix.dev/blog/reproducible-package-management-for-robotics)
 - [TermViz - ROS visualization on the terminal](https://github.com/carzum/termviz)
+- [worldflux/safety-gate-action](https://github.com/worldflux/safety-gate-action) - Offline GitHub Action and CLI wrapper (worldflux-cli) for ROS 2 .mcap safety regression diffs, SARIF 2.1.0 reports, and EU 2023/1230 CI gates
 
 
 ## Data Visualization & UI
