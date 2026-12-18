@@ -65,6 +65,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 ### Robots
 
 - [boston-dynamics/spot-sdk](https://github.com/boston-dynamics/spot-sdk) - Spot SDK
+- [nazeeh111/Coded-Fleet](https://github.com/nazeeh111/Coded-Fleet) - Multi-robot assignment and timing decoder with matched simulations and Robotarium pose replay
 - [copper-project/copper-rs](https://github.com/copper-project/copper-rs) - Robot SDK in Rust (deterministic and high performance)  
 - [facebookresearch/home-robot](https://github.com/facebookresearch/home-robot) - Mobile manipulation research tools for roboticists
 - [facebookresearch/pyrobot](https://github.com/facebookresearch/pyrobot) PyRobot: An Open Source Robotics Research Platform
