@@ -68,6 +68,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 - [copper-project/copper-rs](https://github.com/copper-project/copper-rs) - Robot SDK in Rust (deterministic and high performance)  
 - [facebookresearch/home-robot](https://github.com/facebookresearch/home-robot) - Mobile manipulation research tools for roboticists
 - [facebookresearch/pyrobot](https://github.com/facebookresearch/pyrobot) PyRobot: An Open Source Robotics Research Platform
+- [ofraMesseJ/qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety envelope verifier (288.9 ns/op, C-ABI FFI, ROS 2 compatible) and geometric QUBO solver for autonomous robotics
 - [resibots/minitaur_sdk](https://github.com/resibots/minitaur_sdk) - Minitaur SDK extension
 - [robotemi/sdk](https://github.com/robotemi/sdk) - temi SDK
 - Anki Cozmo [Python SDK](https://github.com/anki/cozmo-python-sdk), [C# SDK](https://github.com/anki/cozmo-csharp-sdk), and [PyCozmo](https://github.com/zayfod/pycozmo)
