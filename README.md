@@ -92,6 +92,7 @@ A list of open-source, affordable, less-known, or visionary robotics projects ..
 
 ## Command Line Tools
 
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Finds out in simulation if a legged robot walks and which servos it needs
 - [linux_isolate_process](https://github.com/adityapande-1995/linux_isolate_process)
 - [ros command](https://github.com/MetroRobots/ros_command) - Unifying the ROS command line tools
 - [ROSA](https://github.com/nasa-jpl/rosa) - The ROS Agent
