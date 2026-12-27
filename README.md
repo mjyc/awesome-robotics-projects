@@ -262,6 +262,7 @@ but not robotics-specific
 - [Awesome Robotics](https://github.com/Kiloreux/awesome-robotics) (Kiloreux)
 - [Awesome Weekly Robotics](https://github.com/msadowski/awesome-weekly-robotics)
 - [awesome-cloud-robotics](https://github.com/Airbotics/awesome-cloud-robotics)
+- [Open Robotics & Physical AI Index](https://github.com/robosignal/open-robotics-index) - Open CC BY 4.0 index and market breakdown of 18,405 robotics and physical-AI companies across 110 markets
 
 
 ## Shameless Self-Advertisement
