@@ -127,6 +127,7 @@ that are physically accurate, photo realistic, or roboticist friendly.
 - [Flightmare](https://uzh-rpg.github.io/flightmare/) - A Flexible Quadrotor Simulator
 - [Gazebo](http://gazebosim.org/) - Gazebo is an open-source 3D robotics simulator
 - [Gibson](http://gibsonenv.stanford.edu/) - Gibson is a perceptual and physics Simulator
+- [Kestrel Autonomy](https://kestrel-autonomy.com/) - Open-source simulator for GPS-denied UAV navigation, GNSS jamming and sensor failures
 - [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) - Benchmarking Knowledge Transfer in Lifelong Robot Learning
 - [MetaDrive](https://github.com/metadriverse/metadrive/) -  Open-source Driving Simulator for AI and Autonomy Research
 - [MORSE](http://morse-simulator.github.io/) - The open-source simulator for academic robotics
