@@ -134,6 +134,7 @@ that are physically accurate, photo realistic, or roboticist friendly.
 - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac-sim) - Simulate, test and iterate virtual robots in a high fidelity 3D environment
 - [OmniGibson](https://github.com/StanfordVL/OmniGibson) - A platform for accelerating Embodied AI research built upon NVIDIA's Omniverse engine
 - [Open 3D Engine (O3DE)](https://github.com/o3de/o3de) - An Apache 2.0-licensed multi-platform 3D engine that enables developers and content creators to build AAA games, cinema-quality 3D worlds, and high-fidelity simulations without any fees or commercial obligations.
+- [outprinted](https://github.com/outprinted/outprinted) - Open-source local parametric CAD (build123d), Netgen/NGSolve FEA, MuJoCo rigid-body physics simulation with direct MJCF export, and bundled OrcaSlicer 2.4.2 slicing
 - [Project dave](https://github.com/Field-Robotics-Lab/dave/wiki) - A simulation environment to support the rapid testing and evaluation of underwater robotic solutions
 - [SimplerEnv](https://github.com/simpler-env/SimplerEnv) - Simulated Manipulation Policy Evaluation Environments for Real Robot Setups
 - [Unity Robotics Hub](https://github.com/Unity-Technologies/Unity-Robotics-Hub) - Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity
